@@ -1,0 +1,8 @@
+{
+  "name": "VERDANT LABS — Clinical Botanical Skincare",
+  "description": "Barrier-first clinical botanical skincare formulations backed by cold-pressed actives, pH-calibrated emulsions, and transparent ingredient concentrations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

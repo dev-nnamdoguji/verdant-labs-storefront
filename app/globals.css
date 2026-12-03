@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+:root {
+  /* 60% Dominant Canvas — Warm Botanical Alabaster */
+  --bg-primary: #FAF9F5;
+  --bg-elevated: #FFFFFF;
+
+  /* 30% Secondary Surfaces & Borders — Soft Sage Stone */
+  --bg-secondary: #F1F2EC;
+  --border-subtle: #E2E4DA;
+  --text-primary: #141A15;
+  --text-secondary: #525B53;
+
+  /* 10% Brand Anchor & Conversion Actions */
+  --brand-primary: #2D5A27;
+  --brand-hover: #21441D;
+  --brand-tint: #EBF3E6;
+  --brand-vivid: #67B22F;
+
+  /* Complementary Accent */
+  --accent-sale: #C82819;
+}
+
+@theme inline {
+  --font-serif: var(--font-instrument-serif), Georgia, serif;
+  --font-sans: var(--font-plus-jakarta), -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom subtle architectural scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-subtle);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-secondary);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
